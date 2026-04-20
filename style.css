@@ -1,0 +1,44 @@
+#fundo {
+    margin: 0;
+}
+
+
+
+
+
+h1 { 
+    background-color: antiquewhite;
+
+}
+
+#fotopessoa {
+    width: 150px;
+    height: 150px;
+    margin-top: 12px;
+    margin-right: 12px;
+    border-radius: 12px;
+    float: right;
+
+}
+
+#sobre {
+    background-color: #003049;
+    width: 600px;
+    border-radius: 12px;
+}
+
+#texto {
+   margin-left: 16px;
+}
+
+#interior {
+    width: 600px;
+    height: 200px;
+    background-color: #fdf0d5;
+    text-align: left;
+    margin-bottom: 50px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+
+}
+
